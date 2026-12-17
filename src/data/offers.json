@@ -1,0 +1,36 @@
+[
+  {
+    "id": "color-offer",
+    "title": {
+      "en": "Hair Color & Treatment",
+      "ar": "صبغة وعناية بالشعر"
+    },
+    "description": {
+      "en": "Refresh your color and restore shine with a nourishing treatment.",
+      "ar": "جدّدي لون شعرك واستعيدي لمعانه بعلاج مغذٍّ."
+    },
+    "priceCents": 17000,
+    "originalPriceCents": 20000,
+    "serviceId": "color-treatment",
+    "image": "/images/color.webp",
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "nails-offer",
+    "title": {
+      "en": "Nails Care Package",
+      "ar": "باقة العناية بالأظافر"
+    },
+    "description": {
+      "en": "Manicure, pedicure and long-wear polish for hands and feet.",
+      "ar": "مانيكير وباديكير وطلاء يدوم طويلاً لليدين والقدمين."
+    },
+    "priceCents": 6000,
+    "originalPriceCents": 7500,
+    "serviceId": "nails-package",
+    "image": "/images/nails.webp",
+    "enabled": true,
+    "order": 2
+  }
+]

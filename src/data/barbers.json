@@ -1,0 +1,57 @@
+[
+  {
+    "id": "lina",
+    "name": {
+      "en": "Lina Haddad",
+      "ar": "لينا حدّاد"
+    },
+    "role": {
+      "en": "Senior Hair Stylist",
+      "ar": "خبيرة تصفيف الشعر"
+    },
+    "description": {
+      "en": "Color, cuts and modern styling with a personal approach.",
+      "ar": "صبغات وقصّات وتسريحات عصرية بحسب كل إطلالة."
+    },
+    "portrait": "/images/lina.webp",
+    "serviceIds": [
+      "haircut-styling",
+      "blowout",
+      "full-color",
+      "highlights",
+      "keratin",
+      "color-treatment",
+      "scalp-ritual"
+    ],
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "rania",
+    "name": {
+      "en": "Rania Saad",
+      "ar": "رانيا سعد"
+    },
+    "role": {
+      "en": "Nail & Beauty Specialist",
+      "ar": "أخصائية الأظافر والجمال"
+    },
+    "description": {
+      "en": "Careful nail work, refined brows and gentle skin treatments.",
+      "ar": "عناية دقيقة بالأظافر وتنسيق للحواجب وعلاجات لطيفة للبشرة."
+    },
+    "portrait": "/images/rania.webp",
+    "serviceIds": [
+      "manicure",
+      "pedicure",
+      "gel-manicure",
+      "nails-package",
+      "brow-shaping",
+      "brow-tint",
+      "hydration-facial",
+      "scalp-ritual"
+    ],
+    "enabled": true,
+    "order": 2
+  }
+]

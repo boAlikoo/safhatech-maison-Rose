@@ -1,0 +1,59 @@
+{
+  "id": "maison-rose",
+  "name": {
+    "en": "Maison Rose",
+    "ar": "ميزون روز"
+  },
+  "wordmark": {
+    "en": "Maison Rose",
+    "ar": "ميزون روز"
+  },
+  "signature": {
+    "en": "Beauty Salon",
+    "ar": "صالون تجميل"
+  },
+  "description": {
+    "en": "Hair, nail, brow and skin care in a bright Beirut salon.",
+    "ar": "عناية بالشعر والأظافر والحواجب والبشرة في صالون مشرق في بيروت."
+  },
+  "address": {
+    "en": "Beirut, Lebanon",
+    "ar": "بيروت، لبنان"
+  },
+  "demo": true,
+  "timezone": "Asia/Beirut",
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "instagram": "",
+    "maps": ""
+  },
+  "hero": {
+    "title": [
+      {
+        "en": "A little time",
+        "ar": "بعض الوقت"
+      },
+      {
+        "en": "for you.",
+        "ar": "لكِ."
+      }
+    ],
+    "description": {
+      "en": "Expert care for your hair, nails, brows and skin in a modern salon.",
+      "ar": "عناية متخصّصة بشعركِ وأظافركِ وحواجبكِ وبشرتكِ في صالون عصري."
+    },
+    "image": "/images/hero.webp",
+    "alt": {
+      "en": "Woman with long dark hair resting her eyes against a soft pale wall",
+      "ar": "امرأة بشعر داكن طويل تغمض عينيها أمام جدار فاتح ناعم"
+    }
+  },
+  "storefront": {
+    "image": "/images/salon.webp",
+    "alt": {
+      "en": "Bright white salon with plants and a stylist at work",
+      "ar": "صالون أبيض مشرق مع نباتات ومصفّفة أثناء العمل"
+    }
+  }
+}

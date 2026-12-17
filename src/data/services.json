@@ -1,0 +1,268 @@
+[
+  {
+    "id": "haircut-styling",
+    "category": {
+      "en": "Hair",
+      "ar": "الشعر"
+    },
+    "name": {
+      "en": "Women’s Haircut & Styling",
+      "ar": "قصّ وتصفيف الشعر"
+    },
+    "description": {
+      "en": "A tailored cut finished with a smooth blow-dry.",
+      "ar": "قصّة تناسب شكل الوجه مع تصفيف بالسشوار."
+    },
+    "priceCents": 7000,
+    "duration": 60,
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "blowout",
+    "category": {
+      "en": "Hair",
+      "ar": "الشعر"
+    },
+    "name": {
+      "en": "Blow-Dry & Styling",
+      "ar": "سشوار وتصفيف"
+    },
+    "description": {
+      "en": "A polished blowout with volume or soft waves.",
+      "ar": "سشوار يمنح الشعر كثافة أو تموّجات ناعمة."
+    },
+    "priceCents": 4500,
+    "duration": 45,
+    "enabled": true,
+    "order": 2
+  },
+  {
+    "id": "full-color",
+    "category": {
+      "en": "Hair",
+      "ar": "الشعر"
+    },
+    "name": {
+      "en": "Hair Color (Full)",
+      "ar": "صبغة شعر كاملة"
+    },
+    "description": {
+      "en": "Single-process color from roots to ends.",
+      "ar": "صبغة بلون واحد من الجذور حتى الأطراف."
+    },
+    "priceCents": 16000,
+    "duration": 120,
+    "enabled": true,
+    "order": 3
+  },
+  {
+    "id": "highlights",
+    "category": {
+      "en": "Hair",
+      "ar": "الشعر"
+    },
+    "name": {
+      "en": "Highlights (Partial)",
+      "ar": "هايلايت جزئي"
+    },
+    "description": {
+      "en": "A partial foil placement for brighter dimension.",
+      "ar": "خصل مضيئة مختارة لإبراز أبعاد اللون."
+    },
+    "priceCents": 18000,
+    "duration": 120,
+    "enabled": true,
+    "order": 4
+  },
+  {
+    "id": "keratin",
+    "category": {
+      "en": "Hair",
+      "ar": "الشعر"
+    },
+    "name": {
+      "en": "Keratin Treatment",
+      "ar": "علاج الكيراتين"
+    },
+    "description": {
+      "en": "A smoothing treatment to soften frizz.",
+      "ar": "علاج تنعيم يخفّف هيشان الشعر."
+    },
+    "priceCents": 25000,
+    "duration": 150,
+    "enabled": true,
+    "order": 5
+  },
+  {
+    "id": "color-treatment",
+    "category": {
+      "en": "Hair",
+      "ar": "الشعر"
+    },
+    "name": {
+      "en": "Hair Color & Treatment",
+      "ar": "صبغة وعناية بالشعر"
+    },
+    "description": {
+      "en": "Full color followed by a nourishing mask.",
+      "ar": "صبغة كاملة يتبعها قناع مغذٍّ للشعر."
+    },
+    "priceCents": 20000,
+    "duration": 150,
+    "enabled": true,
+    "order": 6
+  },
+  {
+    "id": "manicure",
+    "category": {
+      "en": "Nails",
+      "ar": "الأظافر"
+    },
+    "name": {
+      "en": "Classic Manicure",
+      "ar": "مانيكير كلاسيكي"
+    },
+    "description": {
+      "en": "Nail shaping, cuticle care and classic polish.",
+      "ar": "برد الأظافر والعناية بالجلد المحيط وطلاء كلاسيكي."
+    },
+    "priceCents": 2500,
+    "duration": 35,
+    "enabled": true,
+    "order": 7
+  },
+  {
+    "id": "pedicure",
+    "category": {
+      "en": "Nails",
+      "ar": "الأظافر"
+    },
+    "name": {
+      "en": "Classic Pedicure",
+      "ar": "باديكير كلاسيكي"
+    },
+    "description": {
+      "en": "Foot soak, nail care and a polish finish.",
+      "ar": "نقع القدمين والعناية بالأظافر مع طلاء."
+    },
+    "priceCents": 3500,
+    "duration": 45,
+    "enabled": true,
+    "order": 8
+  },
+  {
+    "id": "gel-manicure",
+    "category": {
+      "en": "Nails",
+      "ar": "الأظافر"
+    },
+    "name": {
+      "en": "Gel Manicure",
+      "ar": "مانيكير جل"
+    },
+    "description": {
+      "en": "Long-wear gel polish with clean nail shaping.",
+      "ar": "طلاء جل يدوم طويلاً مع ترتيب شكل الأظافر."
+    },
+    "priceCents": 4000,
+    "duration": 55,
+    "enabled": true,
+    "order": 9
+  },
+  {
+    "id": "nails-package",
+    "category": {
+      "en": "Nails",
+      "ar": "الأظافر"
+    },
+    "name": {
+      "en": "Nails Care Package",
+      "ar": "باقة العناية بالأظافر"
+    },
+    "description": {
+      "en": "Manicure and pedicure with a long-wear polish finish.",
+      "ar": "مانيكير وباديكير مع طلاء يدوم طويلاً."
+    },
+    "priceCents": 7500,
+    "duration": 90,
+    "enabled": true,
+    "order": 10
+  },
+  {
+    "id": "brow-shaping",
+    "category": {
+      "en": "Brows",
+      "ar": "الحواجب"
+    },
+    "name": {
+      "en": "Brow Shaping",
+      "ar": "تنسيق الحواجب"
+    },
+    "description": {
+      "en": "Careful shaping around your natural brow line.",
+      "ar": "تنسيق دقيق يراعي شكل الحاجب الطبيعي."
+    },
+    "priceCents": 1800,
+    "duration": 20,
+    "enabled": true,
+    "order": 11
+  },
+  {
+    "id": "brow-tint",
+    "category": {
+      "en": "Brows",
+      "ar": "الحواجب"
+    },
+    "name": {
+      "en": "Brow Tint",
+      "ar": "صبغة الحواجب"
+    },
+    "description": {
+      "en": "A custom tint for softly defined brows.",
+      "ar": "لون مخصّص يحدّد الحواجب بنعومة."
+    },
+    "priceCents": 2200,
+    "duration": 25,
+    "enabled": true,
+    "order": 12
+  },
+  {
+    "id": "hydration-facial",
+    "category": {
+      "en": "Spa",
+      "ar": "السبا"
+    },
+    "name": {
+      "en": "Hydrating Facial",
+      "ar": "جلسة ترطيب للوجه"
+    },
+    "description": {
+      "en": "A gentle cleanse, hydrating mask and facial massage.",
+      "ar": "تنظيف لطيف وقناع مرطّب وتدليك للوجه."
+    },
+    "priceCents": 6500,
+    "duration": 60,
+    "enabled": true,
+    "order": 13
+  },
+  {
+    "id": "scalp-ritual",
+    "category": {
+      "en": "Spa",
+      "ar": "السبا"
+    },
+    "name": {
+      "en": "Scalp & Head Massage",
+      "ar": "تدليك الرأس وفروة الشعر"
+    },
+    "description": {
+      "en": "A calming scalp massage with a conditioning finish.",
+      "ar": "تدليك مريح لفروة الرأس مع عناية مرطّبة."
+    },
+    "priceCents": 4200,
+    "duration": 40,
+    "enabled": true,
+    "order": 14
+  }
+]
