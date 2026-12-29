@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { ArrowRight, Clock3 } from 'lucide-react';
 
 export function SectionTitle({ eyebrow, title }) {
-  return <div className="section-title">{eyebrow && <p className="eyebrow">{eyebrow}</p>}<h2>{title}</h2></div>;
+  return <div className="section-title" data-reveal>{eyebrow && <p className="eyebrow">{eyebrow}</p>}<h2>{title}</h2></div>;
 }
 
 export function Services({ services, lang, t, price, choose, booking }) {
@@ -16,7 +16,7 @@ export function Services({ services, lang, t, price, choose, booking }) {
       {categories.map(([id, label]) => <button key={id} type="button" aria-pressed={id === category}
         onClick={() => setCategory(id)}>{label?.[lang] ?? t.services}</button>)}
     </div>}
-    <ul className="service-list">{shown.map(service => <li key={service.id} className="service-row">
+    <ul className="service-list" key={category}>{shown.map((service, index) => <li key={service.id} className="service-row" style={{ '--i': index }}>
       {service.image && <img src={service.image} alt="" loading="lazy" className="service-thumb" />}
       <div className="service-info"><h3>{service.name[lang]}</h3><p className="muted">{service.description[lang]}</p></div>
       <p className="service-duration"><Clock3 size={14} aria-hidden="true" /><bdi>{service.duration} {t.minutes}</bdi></p>
@@ -30,7 +30,7 @@ export function Services({ services, lang, t, price, choose, booking }) {
 export function Barbers({ barbers, lang, t, choose, booking }) {
   return <section id="barbers" className="team-section">
     <SectionTitle title={t.barberTitle} />
-    <div className="profile-grid" data-count={barbers.length}>{barbers.map(barber => <article className="profile" key={barber.id}>
+    <div className="profile-grid" data-count={barbers.length}>{barbers.map((barber, index) => <article className="profile" key={barber.id} data-reveal style={{ '--i': index }}>
       <img src={barber.portrait} alt={barber.name[lang]} loading="lazy" />
       <div><h3>{barber.name[lang]}</h3><p className="profile-role">{barber.role[lang]}</p>
         <p className="muted">{barber.description[lang]}</p>
@@ -47,10 +47,10 @@ export function Barbers({ barbers, lang, t, choose, booking }) {
 export function Offers({ offers, lang, t, price, choose, booking }) {
   return <section id="offers" className="offer-section">
     <SectionTitle title={t.offerTitle} />
-    <div className="offer-grid" data-count={offers.length}>{offers.map(offer => {
+    <div className="offer-grid" data-count={offers.length}>{offers.map((offer, index) => {
       const discount = offer.comparisonPriceCents
         ? Math.round((1 - offer.priceCents / offer.comparisonPriceCents) * 100) : 0;
-      return <article className={'offer-card' + (offer.image ? ' has-image' : '')} key={offer.id}>
+      return <article className={'offer-card' + (offer.image ? ' has-image' : '')} key={offer.id} data-reveal style={{ '--i': index }}>
         {offer.image && <img src={offer.image} alt="" loading="lazy" />}
         <div className="offer-copy">
           <h3>{offer.title[lang]}</h3><p className="muted">{offer.description[lang]}</p>

@@ -14,6 +14,8 @@ npm run preview
 
 Edit business data in `src/data/`, EN/AR copy in `src/locales/`, and local photographs and fonts under `public/`. See the [customization guide](CUSTOMIZATION_GUIDE.md) for schema and client duplication examples.
 
+The visual design lives in `src/maison.css`. Its "Couture layer" adds the arched team portraits, lilac hover washes, the animated category underline and the hero, scroll and dialog motion. `src/hooks/useReveal.js` adds scroll reveals. Visitors who prefer reduced motion get a static page.
+
 This demo uses fictional profiles and blank contact destinations. The form prepares a request that can be copied. It has no backend, appointment inventory or automatic confirmation. On a live configuration, a guest can continue to the salon’s verified WhatsApp and choose whether to send the draft.
 
 ## Photo credits

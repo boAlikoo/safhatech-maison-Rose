@@ -16,6 +16,7 @@ import en from './locales/en.json';
 import ar from './locales/ar.json';
 import { activeOffers, activeOrdered, blankRequest, eligibleBarbers, offerComparisonPrice, priceLabel } from './utils/appointment.js';
 import { businessClock, openingStatus, requestTimes } from './utils/schedule.js';
+import { useReveal } from './hooks/useReveal.js';
 
 const storageKey = 'safhatech:' + business.id + ':preferences';
 const { features, appointment: policy, exchangeRate } = settings;
@@ -52,6 +53,8 @@ export default function App() {
   const booking = features.appointments && services.length > 0;
   const showGallery = features.gallery && gallery.length > 0;
   const nav = ['home', services.length && 'services', active.length && 'offers', barbers.length && 'barbers', showGallery && 'gallery', 'contact'].filter(Boolean);
+
+  useReveal(lang + currency);
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -119,7 +122,7 @@ export default function App() {
         <img src={business.hero.image} alt={business.hero.alt[lang]} fetchPriority="high" />
         <div className="shell hero-content">
           <p className="eyebrow">{business.name[lang]}</p>
-          <h1 id="hero-heading">{business.hero.title.map(line => <span key={line.en}>{line[lang]}</span>)}</h1>
+          <h1 id="hero-heading">{business.hero.title.map((line, index) => <span key={line.en} className="hero-line" style={{ '--i': index }}><span>{line[lang]}</span>{' '}</span>)}</h1>
           <p className="hero-description">{business.hero.description[lang]}</p>
           <div className="hero-actions">
             {booking ? <a ref={heroBooking} href="#appointment" className="button primary"><CalendarDays size={17} aria-hidden="true" />{t.book}</a> :
@@ -135,7 +138,7 @@ export default function App() {
       <div className="shell studio-layout">
         {(barbers.length > 0 || business.storefront) && <div className="studio-team">
           {!!barbers.length && <Barbers {...{ barbers, lang, t, choose, booking }} />}
-          {business.storefront && <img className="storefront" src={business.storefront.image} alt={business.storefront.alt[lang]} loading="lazy" />}
+          {business.storefront && <img className="storefront" data-reveal src={business.storefront.image} alt={business.storefront.alt[lang]} loading="lazy" />}
         </div>}
         <Contact {...{ business, hours, settings, lang, locale, open, t }} />
       </div>

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowUpRight, CalendarDays, Clock3, Instagram, MapPin, Menu, MessageCircle, Phone, X } from 'lucide-react';
 import { timeLabel } from '../utils/schedule.js';
 import { whatsappUrl } from '../utils/appointment.js';
@@ -9,7 +9,15 @@ function Wordmark({ business, lang }) {
 
 export function Header({ business, nav, lang, setLang, currency, setCurrency, settings, booking, t }) {
   const [menu, setMenu] = useState(false);
-  return <header className="site-header" onKeyDown={(event) => {
+  const [scrolled, setScrolled] = useState(false);
+  // Adds a soft shadow under the header once the visitor scrolls past the top.
+  useEffect(() => {
+    const update = () => setScrolled(window.scrollY > 24);
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    return () => window.removeEventListener('scroll', update);
+  }, []);
+  return <header className={'site-header' + (scrolled ? ' is-scrolled' : '')} onKeyDown={(event) => {
     if (event.key === 'Escape' && menu) { setMenu(false); document.getElementById('menu-toggle').focus(); }
   }}>
     <div className="shell header-row">
@@ -55,13 +63,13 @@ export function Contact({ business, hours, settings, lang, locale, open, t }) {
   const links = contactLinks(business, settings.features, t);
   return <section id="contact" className="contact-section" aria-label={t.contact}>
     <div className="contact-grid">
-      <div className="contact-detail"><Clock3 aria-hidden="true" size={20} /><div><h2>{t.hours}</h2>
+      <div className="contact-detail" data-reveal><Clock3 aria-hidden="true" size={20} /><div><h2>{t.hours}</h2>
         {settings.features.status && <p className={open ? 'salon-status open' : 'salon-status'}>{open ? t.open : t.closed}</p>}
         <ul className="hours">{days.map(({ start, end, value }) => <li key={start}>
           {start === 1 && end === 0 ? t.daily : dayName(start) + (start === end ? '' : ' – ' + dayName(end))}: <bdi>{value}</bdi>
         </li>)}</ul>
       </div></div>
-      <div className="contact-detail"><MapPin aria-hidden="true" size={20} /><div>
+      <div className="contact-detail" data-reveal style={{ '--i': 1 }}><MapPin aria-hidden="true" size={20} /><div>
         <h2>{t.visit}</h2><p className="muted">{business.address[lang]}</p>
       </div></div>
       {!!links.length && <div className="contact-actions">{links.map(([url, label, _Icon]) =>
